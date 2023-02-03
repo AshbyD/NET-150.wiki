@@ -1,4 +1,5 @@
 **Lab 1-1: Network Connectivity Testing**
+In this lab, I used the ipconfig command and a few other commands to find the IP addresses and other important information of different organizations and networks. I didn't run into any problems with this lab (I hope), but I was unable to tinker with the VM settings since I'm working from my personal computer with viewportal. Important commands I used were ipconfig, which brought up the information for my computer, but more importantly you can tack on /all at the end to get far more information. Ping is another useful command that can send packets to a website or IP address and check if they are received, as well as providing how long it took. Another useful command is tracert, which can show you the route and how many 'hops' information you send to a given target is. The last command we used was nslookup, which can show you the address and default server of your own computer, as well as the addresses for other sites you put in.
 
 
 **Lab 2-1:**
