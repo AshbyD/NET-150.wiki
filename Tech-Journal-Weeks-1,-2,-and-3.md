@@ -7,3 +7,9 @@ In this lab, I set up a small network of 6 PCs and 2 switches, connected them, a
 
 
 **Lab 2-2: Observing LAN Activity**
+Important Commands: 
+arp -d  |  Dumps cache for ARP
+arp -a  |  Finds MAC of gateway
+getmac  |  Finds MAC of PC / NIC
+The MAC address is the computer's physical address, which is really important when sending or receiving information. Without it, you would only be able to get information or messages to the network using the IP address, and then you would have to send it to every device on the network, as you have no way of identifying the correct destination device. There are a lot of different MAC addresses you need to know when scanning pings, including the source, destination, and gateway MAC addresses. 
+Wireshark is a bit complicated, but starting and using captures is pretty simple. Simply right clicking the one you want to use (in this case, the ethernet connection) allows you to start a capture. The red square on the top left stops a capture. You can even search for things specifically using the search bar on top, but for some reason searching ICMP did not show me any results until I searched it in lowercase. Maybe it just doesn't take uppercase as a search parameter?
