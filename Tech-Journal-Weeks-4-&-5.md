@@ -1,2 +1,2 @@
-**LAB 4-1: Observing ARP with Packet Tracer**  |   
+**LAB 4-1: Observing ARP with Packet Tracer**     
 Through this lab, I became much more confident with Cisco packet tracer. PCs are given a MAC address as soon as you put them down, but are not given an IP address until you set one. Connecting them to the switch allows them to communicate using the IP addresses you've set. You can use the CLI, effectively the switch's command prompt, to find the MAC addresses and ports of all connected devices using *show mac-address-table* from the admin console, which you reach with *enable*. I didn't really have any problems with this lab, and all of the pieces were smooth sailing.
