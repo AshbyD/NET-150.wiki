@@ -9,7 +9,7 @@ Image of laptop 1 after part 2
 
 To finish the lab, I connected the routers to each other with crossover cable, connected the wired router to the server with crossover cable, and added the IP to the server and the port IPs to the wired router.
 ![image](https://user-images.githubusercontent.com/123128576/231202307-0b72dda9-cf20-4134-b8d2-60e6be6334be.png)
-
 Image of network after part 3
+
 **Troubleshooting**
 To finish my lab, I still needed to get the wired and wireless router connected properly. To do this, I simply rewired the Wireless and wired routers to connect to the wireless routers internet port. After that, my network was finished.
